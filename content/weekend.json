@@ -1,30 +1,20 @@
 {
-  "weekendStart": "2026-12-11",
-  "weekendEnd": "2026-12-13",
-  "updatedAt": "2026-12-07",
-  "summary": "One dated dog event turned up this weekend, the Jingle Paws 5K on Saturday, plus two reliable spots where you will meet other dog owners and a leashed trail outing. David H. Ready Dog Park behind City Hall is scheduled to stay closed until December 23, and the Demuth Park dog parks were still under construction when we last checked, so call the city at 760 323 8272 before heading to either.",
-  "heatNote": "Mid December days in the Coachella Valley are expected to be mild, with highs roughly in the low 70s °F and cool evenings, but this is an early estimate, so recheck the forecast closer to the day and watch for wind.",
-  "topPick": "Jingle Paws 5K",
+  "weekendStart": "2026-12-18",
+  "weekendEnd": "2026-12-20",
+  "updatedAt": "2026-12-14",
+  "summary": "No dog specific events are confirmed for this weekend, so here are four reliable spots to meet other dog owners. The Santa Runs 5K on Saturday benefits the Palm Springs Animal Shelter, but its dog policy is unconfirmed this year. David H. Ready Dog Park behind City Hall is scheduled to reopen December 23, so skip it this weekend, and call the city at 760 323 8272 for Demuth Park dog park status.",
+  "heatNote": "Highs are expected in the 60s to low 70s °F with cool evenings, comfortable for dogs, but this is an early estimate, so recheck the forecast closer to the day and watch for wind.",
+  "topPick": "Boozehounds",
   "picks": [
-    {
-      "name": "Jingle Paws 5K",
-      "kind": "community",
-      "when": "Saturday, December 12. Check in at 7:30 am, 5K starts at 9:00 am, Elf Dash for kids 10 and under follows",
-      "where": "Ruth Hardy Park, Palm Springs (one listing names Temple Isaiah instead)",
-      "cost": "Registration fee applies, see the race page",
-      "why": "A holiday run and walk that raises money for Guide Dogs of the Desert, with Santa suits encouraged and plenty of dog people on the course.",
-      "check": "Listings disagree on the location, so confirm on the RunSignUp page or with Guide Dogs of the Desert before you go, and ask about dog rules and registration.",
-      "link": "https://runsignup.com/Race/JinglePaws/Page/Event-Info"
-    },
     {
       "name": "Boozehounds",
       "kind": "community",
-      "when": "Weekend brunch, happy hour and dinner, hours vary by source",
+      "when": "Sunday, December 20, drag lunch on the patio 2 pm to 4 pm. Other hours vary by source",
       "where": "2080 N. Palm Canyon Drive, Palm Springs",
       "cost": "Pay for what you order",
       "why": "A restaurant built around dogs and their people, so the tables around you are full of fellow dog owners.",
       "check": "Listed hours differ between sites, so call to confirm. 760 656 0067.",
-      "link": "https://boozehoundsps.com"
+      "link": "https://www.visitgreaterpalmsprings.com/listing/boozehounds-palm-springs/37345/amp/"
     },
     {
       "name": "4 Paws Coffee Co.",
@@ -45,12 +35,23 @@
       "why": "Leashed dogs are welcome on the preserve trails, and cool December mornings are ideal for a hike where you will likely cross paths with other dog owners.",
       "check": "Confirm weekend hours with the Wildlands Conservancy, keep your dog on a leash, and check wind in the pass before you drive out.",
       "link": "https://wildlandsconservancy.org/preserves/whitewater"
+    },
+    {
+      "name": "Palm Springs Air Museum",
+      "kind": "outing",
+      "when": "Weekend daytime, confirm hours before you go",
+      "where": "745 N. Gene Autry Trail, Palm Springs",
+      "cost": "Admission applies, see the museum website",
+      "why": "Leashed dogs are welcome at this attraction, a place to stroll with your dog among vintage aircraft and chat with other visitors.",
+      "check": "Dogs must stay leashed. Confirm current hours, admission and any indoor hangar dog rules on the museum website before you go.",
+      "link": "https://palmspringsairmuseum.org"
     }
   ],
   "sources": [
-    {"title": "Jingle Paws 5K event info", "url": "https://runsignup.com/Race/JinglePaws/Page/Event-Info"},
-    {"title": "NBC Palm Springs on Palm Springs dog park closures", "url": "https://www.nbcpalmsprings.com/local-and-community/2026/03/23/palm-springs-dog-park-closes-for-maintenance-temporary-sites-open"},
+    {"title": "Santa Runs Palm Springs listing", "url": "https://dogtrekker.com/events/santa-runs-palm-springs/"},
+    {"title": "NBC Palm Springs on Palm Springs park closures", "url": "https://www.nbcpalmsprings.com/2026/08/03/palm-springs-parks-are-getting-their-fall-glowup"},
     {"title": "City of Palm Springs recreation", "url": "https://www.palmspringsca.gov/recreation"},
-    {"title": "Boozehounds Palm Springs", "url": "https://www.visitgreaterpalmsprings.com/listing/boozehounds-palm-springs/37345/amp/"}
+    {"title": "Boozehounds Palm Springs", "url": "https://www.visitgreaterpalmsprings.com/listing/boozehounds-palm-springs/37345/amp/"},
+    {"title": "NBC Palm Springs weather outlook", "url": "https://www.nbcpalmsprings.com/weather/2026/12/12/an-nbc-palm-springs-weather-headsup-on-saturday-december-12-2026"}
   ]
 }
